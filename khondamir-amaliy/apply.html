@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ishga ariza — Worklane</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body class="section-page">
+    <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="i-briefcase" viewBox="0 0 24 24">
+    <rect x="3" y="7" width="18" height="14" rx="2" />
+    <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12a20 20 0 0 0 18 0M12 13v2" />
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="10.8" cy="10.8" r="6.3" />
+    <path d="m16 16 4 4" />
+  </symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24">
+    <path d="M20 10c0 5-8 10.5-8 10.5S4 15 4 10a8 8 0 1 1 16 0Z" />
+    <circle cx="12" cy="10" r="2.5" />
+  </symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" /></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" /></symbol>
+  <symbol id="i-sliders" viewBox="0 0 24 24">
+    <path d="M4 7h5m4 0h7M4 17h9m4 0h3" />
+    <circle cx="11" cy="7" r="2" />
+    <circle cx="15" cy="17" r="2" />
+  </symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="8.5" />
+    <path d="M12 7.5V12l3 2" />
+  </symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24">
+    <rect x="3" y="6" width="18" height="13" rx="2" />
+    <path d="M21 10h-5a2.5 2.5 0 0 0 0 5h5M16 12.5h.01" />
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" /></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24">
+    <circle cx="12" cy="8" r="3.25" />
+    <path d="M5 20v-1.5a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4V20" />
+  </symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7" /></symbol>
+</svg>
+
+<a class="skip-link" href="#main-content">Asosiy mazmunga o‘tish</a>
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="wordmark" href="index.html" aria-label="Worklane bosh sahifasi">
+      <span class="brand-icon"
+        ><svg class="icon" aria-hidden="true"><use href="#i-briefcase" /></svg
+      ></span>
+      worklane<span class="wordmark-period">.</span>
+    </a>
+    <nav class="main-nav" aria-label="Asosiy navigatsiya">
+      <a class="nav-link" href="index.html#jobs" data-page="index">Ish qidirish</a>
+      <a class="nav-link" href="companies.html" data-page="companies">Kompaniyalar</a>
+      <a class="nav-link" href="salaries.html" data-page="salaries">Maoshlar</a>
+    </nav>
+    <div class="header-actions">
+      <a class="profile-link" href="profile.html">
+        <svg class="icon" aria-hidden="true"><use href="#i-user" /></svg> Profil
+      </a>
+      <button class="button button-primary post-button" type="button" data-panel="post">
+        <svg class="icon" aria-hidden="true"><use href="#i-plus" /></svg> E’lon berish
+      </button>
+    </div>
+  </div>
+</header>
+    <main id="main-content">
+      <section class="hero section-hero"><div class="container page-intro"><h1>Ishga ariza</h1><p class="hero-description">Ariza demo hisobingizda saqlanadi.</p></div></section>
+      <div class="container section-content account-container">
+        <section class="profile-card">
+  <h2 id="role-title"></h2><p id="role-meta"></p>
+  <form id="apply-form" class="work-form" hidden>
+    <label>Ism va familiya<input name="name" required maxlength="80" autocomplete="name"></label>
+    <label>Email<input name="email" required type="email" maxlength="180" autocomplete="email"></label>
+    <label>Telefon<input name="phone" type="tel" maxlength="36" autocomplete="tel"></label>
+    <label>Rezyume yoki portfolio havolasi<input name="resume" type="url" maxlength="250" placeholder="https://..."></label>
+    <label>Nega bu ishga moskelasiz?<textarea name="letter" maxlength="1500" rows="5" required></textarea></label>
+    <p class="form-message" role="status"></p><button class="button button-primary" type="submit">Ariza topshirish</button>
+  </form>
+  <a id="application-back" href="profile.html" hidden>Profilimdagi arizalarni ko‘rish</a></section>
+      </div>
+    </main>
+    <footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-identity">
+      <a class="wordmark" href="index.html" aria-label="Worklane bosh sahifasi">
+        <span class="brand-icon"
+          ><svg class="icon" aria-hidden="true"><use href="#i-briefcase" /></svg
+        ></span>
+        worklane<span class="wordmark-period">.</span>
+      </a>
+      <small>© 2026 Worklane</small>
+    </div>
+    <nav class="footer-nav" aria-label="Quyi navigatsiya">
+      <a href="index.html#jobs">Ish qidirish</a>
+      <button type="button" data-panel="about">Biz haqimizda</button>
+      <button type="button" data-panel="privacy">Maxfiylik</button>
+    </nav>
+  </div>
+</footer>
+
+<dialog class="panel" id="info-panel" aria-labelledby="panel-title">
+  <form class="panel-close" method="dialog">
+    <button type="submit" aria-label="Yopish">
+      <svg class="icon" aria-hidden="true"><use href="#i-close" /></svg>
+    </button>
+  </form>
+  <p class="panel-eyebrow" id="panel-label"></p>
+  <h2 id="panel-title" tabindex="-1"></h2>
+  <div id="panel-content"></div>
+</dialog>
+    <script src="account.js" defer></script>
+    <script src="site.js" defer></script>
+    <script src="jobs-data.js" defer></script>
+    <script src="account-pages.js" defer></script>
+  </body>
+</html>

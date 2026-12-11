@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Worklane — Ish qidirish</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true">
+      <symbol id="i-briefcase" viewBox="0 0 24 24">
+        <rect x="3" y="7" width="18" height="14" rx="2" />
+        <path
+          d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12a20 20 0 0 0 18 0M12 13v2" />
+      </symbol>
+      <symbol id="i-search" viewBox="0 0 24 24">
+        <circle cx="10.8" cy="10.8" r="6.3" />
+        <path d="m16 16 4 4" />
+      </symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24">
+        <path d="M20 10c0 5-8 10.5-8 10.5S4 15 4 10a8 8 0 1 1 16 0Z" />
+        <circle cx="12" cy="10" r="2.5" />
+      </symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path
+          d="M12 5v14M5 12h14" /></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path
+          d="M4 12h15m-6-6 6 6-6 6" /></symbol>
+      <symbol id="i-sliders" viewBox="0 0 24 24">
+        <path d="M4 7h5m4 0h7M4 17h9m4 0h3" />
+        <circle cx="11" cy="7" r="2" />
+        <circle cx="15" cy="17" r="2" />
+      </symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24"><path
+          d="m6 9 6 6 6-6" /></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="8.5" />
+        <path d="M12 7.5V12l3 2" />
+      </symbol>
+      <symbol id="i-wallet" viewBox="0 0 24 24">
+        <rect x="3" y="6" width="18" height="13" rx="2" />
+        <path d="M21 10h-5a2.5 2.5 0 0 0 0 5h5M16 12.5h.01" />
+      </symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path
+          d="m6 6 12 12M18 6 6 18" /></symbol>
+      <symbol id="i-user" viewBox="0 0 24 24">
+        <circle cx="12" cy="8" r="3.25" />
+        <path d="M5 20v-1.5a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4V20" />
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path
+          d="m5 12 4.5 4.5L19 7" /></symbol>
+    </svg>
+
+    <a class="skip-link" href="#main-content">Asosiy mazmunga o‘tish</a>
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a class="wordmark" href="index.html"
+          aria-label="Worklane bosh sahifasi">
+          <span class="brand-icon"><svg class="icon" aria-hidden="true"><use
+                href="#i-briefcase" /></svg></span>
+          worklane<span class="wordmark-period">.</span>
+        </a>
+        <nav class="main-nav" aria-label="Asosiy navigatsiya">
+          <a class="nav-link" href="index.html#jobs" aria-current="page">Ish
+            qidirish</a>
+          <a class="nav-link" href="companies.html"
+            data-page="companies">Kompaniyalar</a>
+          <a class="nav-link" href="salaries.html"
+            data-page="salaries">Maoshlar</a>
+        </nav>
+        <div class="header-actions">
+          <a class="profile-link" href="profile.html" data-page="profile">
+            <svg class="icon" aria-hidden="true"><use href="#i-user" /></svg>
+            Profil
+          </a>
+          <button class="button button-primary post-button" type="button"
+            data-panel="post">
+            <svg class="icon" aria-hidden="true"><use href="#i-plus" /></svg>
+            E’lon berish
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-inner">
+          <div class="hero-eyebrow"><span class="eyebrow-dot"></span> ZAMONAVIY
+            ISH PORTALI</div>
+          <h1 id="hero-title">Yangi ish sari <span>qadam qo‘ying.</span></h1>
+          <p class="hero-description">
+            Yangilik yaratayotgan kompaniyalarda o‘zingizga mos ish toping.
+          </p>
+          <form class="search-bar" id="job-search" role="search"
+            aria-label="Ish qidirish">
+            <label class="search-field">
+              <svg class="icon" aria-hidden="true"><use
+                  href="#i-search" /></svg>
+              <span class="visually-hidden">Lavozim yoki kalit so‘z</span>
+              <input type="search" name="keyword"
+                placeholder="Lavozim yoki kalit so‘z" />
+            </label>
+            <label class="search-field search-location">
+              <svg class="icon" aria-hidden="true"><use href="#i-pin" /></svg>
+              <span class="visually-hidden">Joylashuv</span>
+              <input type="search" name="location" placeholder="Joylashuv" />
+            </label>
+            <button class="button button-primary search-button"
+              type="submit">Qidirish</button>
+          </form>
+          <div class="popular" aria-label="Ommabop qidiruvlar">
+            <span class="popular-label">Ommabop:</span>
+            <button
+              type="button"
+              data-popular="Masofaviy"
+              data-field="location"
+              aria-pressed="false">
+              Masofaviy
+            </button>
+            <button
+              type="button"
+              data-popular="Veb-interfeys"
+              data-field="keyword"
+              aria-pressed="false">
+              Veb-interfeys
+            </button>
+            <button type="button" data-popular="Dizayn" data-field="keyword"
+              aria-pressed="false">
+              Dizayn
+            </button>
+            <button
+              type="button"
+              data-popular="Marketing"
+              data-field="keyword"
+              aria-pressed="false">
+              Marketing
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <div class="container board" id="jobs">
+        <aside class="filter-card" aria-labelledby="filter-title">
+          <div class="filter-header">
+            <h2 id="filter-title">
+              <svg class="icon" aria-hidden="true"><use
+                  href="#i-sliders" /></svg> Filtrlar
+            </h2>
+            <div class="filter-actions">
+              <button class="text-button" id="clear-filters" type="button">
+                Barchasini tozalash
+              </button>
+              <button
+                class="filter-toggle"
+                id="filter-toggle"
+                type="button"
+                aria-expanded="false"
+                aria-controls="job-filters"
+                aria-label="Filtrlarni ochish yoki yopish">
+                <svg class="icon" aria-hidden="true"><use
+                    href="#i-chevron" /></svg>
+              </button>
+            </div>
+          </div>
+          <form class="filter-form" id="job-filters">
+            <fieldset>
+              <legend>Bandlik turi</legend>
+              <label><input type="checkbox" name="type" value="Full-time" />
+                To‘liq bandlik</label>
+              <label><input type="checkbox" name="type" value="Part-time" />
+                Qisman bandlik</label>
+              <label><input type="checkbox" name="type" value="Contract" />
+                Shartnoma asosida</label>
+            </fieldset>
+            <fieldset>
+              <legend>Tajriba darajasi</legend>
+              <label><input type="checkbox" name="level" value="Entry level" />
+                Boshlang‘ich
+                daraja</label>
+              <label><input type="checkbox" name="level" value="Mid level" />
+                O‘rta daraja</label>
+              <label><input type="checkbox" name="level" value="Senior level" />
+                Yuqori daraja</label>
+            </fieldset>
+            <fieldset>
+              <legend>Maosh oralig‘i</legend>
+              <label><input type="checkbox" name="salary" value="under-80" />
+                $80 mingdan kam</label>
+              <label><input type="checkbox" name="salary" value="80-120" />
+                $80–120 ming</label>
+              <label><input type="checkbox" name="salary" value="120-plus" />
+                $120 mingdan
+                boshlab</label>
+            </fieldset>
+          </form>
+        </aside>
+
+        <section class="feed" aria-labelledby="jobs-heading">
+          <div class="feed-header">
+            <div>
+              <h2 id="jobs-heading" tabindex="-1">Yangi e’lonlar</h2>
+              <p class="result-count" id="result-count" role="status"></p>
+            </div>
+            <label class="sort-control">
+              <span class="sort-label">Saralash:</span>
+              <span class="visually-hidden">Ish e’lonlarini saralash</span>
+              <select id="job-sort">
+                <option value="recent">Eng yangi</option>
+                <option value="salary">Eng yuqori maosh</option>
+              </select>
+              <svg class="icon" aria-hidden="true"><use
+                  href="#i-chevron" /></svg>
+            </label>
+          </div>
+          <ul class="job-list" id="job-list"></ul>
+          <div class="empty-state" id="empty-state" hidden>
+            <span class="empty-icon"><svg class="icon" aria-hidden="true"><use
+                  href="#i-search" /></svg></span>
+            <h3>Mos ish e’lonlari topilmadi</h3>
+            <p>Boshqa kalit so‘z bilan qidiring yoki filtrlarni tozalang.</p>
+            <button class="button button-outline" id="reset-search"
+              type="button">
+              Qidiruvni tozalash
+            </button>
+          </div>
+          <noscript><p>Namunaviy e’lonlarni ko‘rish va filtrlash uchun
+              JavaScript’ni yoqing.</p></noscript>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-identity">
+          <a class="wordmark" href="index.html"
+            aria-label="Worklane bosh sahifasi">
+            <span class="brand-icon"><svg class="icon" aria-hidden="true"><use
+                  href="#i-briefcase" /></svg></span>
+            worklane<span class="wordmark-period">.</span>
+          </a>
+          <small>© 2026 Worklane</small>
+        </div>
+        <nav class="footer-nav" aria-label="Quyi navigatsiya">
+          <a href="index.html#jobs">Ish qidirish</a>
+          <button type="button" data-panel="about">Biz haqimizda</button>
+          <button type="button" data-panel="privacy">Maxfiylik</button>
+        </nav>
+      </div>
+    </footer>
+
+    <dialog class="panel" id="info-panel" aria-labelledby="panel-title">
+      <form class="panel-close" method="dialog">
+        <button type="submit" aria-label="Yopish">
+          <svg class="icon" aria-hidden="true"><use href="#i-close" /></svg>
+        </button>
+      </form>
+      <p class="panel-eyebrow" id="panel-label"></p>
+      <h2 id="panel-title" tabindex="-1"></h2>
+      <div id="panel-content"></div>
+    </dialog>
+
+    <template id="job-template">
+      <li>
+        <article class="job-card">
+          <div class="job-top">
+            <span class="company-logo" aria-hidden="true"></span>
+            <div class="job-heading">
+              <h3><button class="job-details-button"
+                  type="button"></button></h3>
+              <p class="company-name"></p>
+            </div>
+            <span class="job-time"><svg class="icon" aria-hidden="true"><use
+                  href="#i-clock" /></svg><span></span></span>
+          </div>
+          <div class="job-bottom">
+            <ul class="job-tags" aria-label="Lavozim tafsilotlari">
+              <li class="job-tag job-location">
+                <svg class="icon" aria-hidden="true"><use
+                    href="#i-pin" /></svg><span></span>
+              </li>
+              <li class="job-tag job-type"></li>
+              <li class="job-tag job-salary">
+                <svg class="icon" aria-hidden="true"><use
+                    href="#i-wallet" /></svg><span></span>
+              </li>
+            </ul>
+            <button class="button button-outline apply-button" type="button">
+              Ariza topshirish <svg class="icon" aria-hidden="true"><use
+                  href="#i-arrow" /></svg>
+            </button>
+          </div>
+        </article>
+      </li>
+    </template>
+
+    <script src="account.js" defer></script>
+    <script src="site.js" defer></script>
+    <script src="jobs-data.js" defer></script>
+    <script src="jobs.js" defer></script>
+  </body>
+</html>
